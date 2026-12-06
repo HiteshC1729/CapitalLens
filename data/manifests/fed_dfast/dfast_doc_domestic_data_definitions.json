@@ -1,0 +1,30 @@
+{
+  "description": "Domestic scenario variable definitions (2025 edition; 2026 edition not found)",
+  "provider": "fed_dfast",
+  "source_id": "dfast_doc_domestic_data_definitions",
+  "versions": [
+    {
+      "extra": {},
+      "raw_path": "raw/fed_dfast/dfast_doc_domestic_data_definitions/20261206T050321Z__2b4275013292.pdf",
+      "retrieval": {
+        "content_type": "application/pdf",
+        "final_url": "https://www.federalreserve.gov/supervisionreg/files/domestic-data-definitions-2025.pdf",
+        "http_status": 200,
+        "method": "GET",
+        "request_note": null,
+        "retrieved_at_utc": "2026-12-06T05:03:21Z",
+        "url": "https://www.federalreserve.gov/supervisionreg/files/domestic-data-definitions-2025.pdf"
+      },
+      "sha256": "2b42750132928759911ae66fffbc161e1f28a776fdc332afeca4f1eb54dbc681",
+      "size_bytes": 127283,
+      "validation": {
+        "coverage": {
+          "size_bytes": 127283
+        },
+        "errors": [],
+        "passed": true,
+        "warnings": []
+      }
+    }
+  ]
+}

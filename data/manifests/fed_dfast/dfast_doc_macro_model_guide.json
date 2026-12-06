@@ -1,0 +1,30 @@
+{
+  "description": "2026 macroeconomic model guide",
+  "provider": "fed_dfast",
+  "source_id": "dfast_doc_macro_model_guide",
+  "versions": [
+    {
+      "extra": {},
+      "raw_path": "raw/fed_dfast/dfast_doc_macro_model_guide/20261206T050320Z__18854672d431.pdf",
+      "retrieval": {
+        "content_type": "application/pdf",
+        "final_url": "https://www.federalreserve.gov/supervisionreg/files/2026-final-macroeconomic-model-guide.pdf",
+        "http_status": 200,
+        "method": "GET",
+        "request_note": null,
+        "retrieved_at_utc": "2026-12-06T05:03:20Z",
+        "url": "https://www.federalreserve.gov/supervisionreg/files/2026-final-macroeconomic-model-guide.pdf"
+      },
+      "sha256": "18854672d431ba2c5f065a6049456f7de9e245528174ed030449935d9a6bed0d",
+      "size_bytes": 2782822,
+      "validation": {
+        "coverage": {
+          "size_bytes": 2782822
+        },
+        "errors": [],
+        "passed": true,
+        "warnings": []
+      }
+    }
+  ]
+}

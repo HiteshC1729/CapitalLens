@@ -1,0 +1,48 @@
+{
+  "description": "Federal Reserve Board: Charge-Off and Delinquency Rates on Loans and Leases at Commercial Banks",
+  "provider": "fed_data",
+  "source_id": "fed_chgdel",
+  "versions": [
+    {
+      "extra": {
+        "series": [
+          "STFBQCCC%STFBAILCC_MA.Q",
+          "STFBQDCC%STFBAILCC_XEOP_MA.Q"
+        ]
+      },
+      "raw_path": "raw/fed_data/fed_chgdel/20261206T064742Z__b35a570c8e7a.zip",
+      "retrieval": {
+        "content_type": "application/x-zip-compressed",
+        "final_url": "https://www.federalreserve.gov/releases/chgdel/data/FRB_CHGDEL_xml.zip",
+        "http_status": 200,
+        "method": "GET",
+        "request_note": null,
+        "retrieved_at_utc": "2026-12-06T06:47:42Z",
+        "url": "https://www.federalreserve.gov/releases/chargeoff/data/FRB_CHGDEL_xml.zip"
+      },
+      "sha256": "b35a570c8e7abe265c19e39cbcad67091a0add1b3b6df138b4e288586dc650a8",
+      "size_bytes": 282290,
+      "validation": {
+        "coverage": {
+          "FRB_CC_CHARGEOFF_RATE": {
+            "first_observation": "1985-03-31",
+            "frequency": "quarterly",
+            "last_observation": "2026-09-30",
+            "missing_values": 0,
+            "observations": 167
+          },
+          "FRB_CC_DELINQUENCY_RATE": {
+            "first_observation": "1991-03-31",
+            "frequency": "quarterly",
+            "last_observation": "2026-09-30",
+            "missing_values": 0,
+            "observations": 143
+          }
+        },
+        "errors": [],
+        "passed": true,
+        "warnings": []
+      }
+    }
+  ]
+}

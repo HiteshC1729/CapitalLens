@@ -1,0 +1,58 @@
+{
+  "description": "Bank-level stress test results, all exercises",
+  "provider": "fed_dfast",
+  "source_id": "dfast_public_results",
+  "versions": [
+    {
+      "extra": {},
+      "raw_path": "raw/fed_dfast/dfast_public_results/20261206T050314Z__320f742b7ac6.csv",
+      "retrieval": {
+        "content_type": "application/octet-stream",
+        "final_url": "https://www.federalreserve.gov/supervisionreg/files/public_results_DFAST_2026.csv",
+        "http_status": 200,
+        "method": "GET",
+        "request_note": null,
+        "retrieved_at_utc": "2026-12-06T05:03:14Z",
+        "url": "https://www.federalreserve.gov/supervisionreg/files/public_results_DFAST_2026.csv"
+      },
+      "sha256": "320f742b7ac6098af612bd0c3bbb42815663eea9a05c46c8190f86f57569059d",
+      "size_bytes": 189591,
+      "validation": {
+        "coverage": {
+          "columns": 62,
+          "distinct_id_rssd": 46,
+          "exercises": 15,
+          "missing_cells_by_column": {
+            "aoci_incl_capital_actual_amt": 53,
+            "aoci_incl_capital_end_amt": 19,
+            "common_equity_tier1_actual_rat": 115,
+            "common_equity_tier1_end_rat": 19,
+            "common_equity_tier1_min_rat": 19,
+            "expense_noninterest_amt": 355,
+            "expense_noninterest_rate": 355,
+            "income_net_interest_amt": 355,
+            "income_net_interest_rate": 355,
+            "income_noninterest_amt": 355,
+            "income_noninterest_rate": 355,
+            "income_other_comprehensive_amt": 19,
+            "revenue_other_amt": 33,
+            "rwa_general_appr_actual_amt": 539,
+            "rwa_general_appr_end_amt": 539,
+            "rwa_standardized_appr_actual_amt": 145,
+            "rwa_standardized_appr_end_amt": 19,
+            "supp_leverage_actual_rat": 446,
+            "supp_leverage_end_rat": 376,
+            "supp_leverage_min_rat": 376,
+            "tier1_common_actual_rat": 520,
+            "tier1_common_end_rat": 520,
+            "tier1_common_min_rat": 520
+          },
+          "rows": 665
+        },
+        "errors": [],
+        "passed": true,
+        "warnings": []
+      }
+    }
+  ]
+}

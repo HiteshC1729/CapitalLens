@@ -1,0 +1,40 @@
+{
+  "description": "Historical domestic macro variables (Actual), 1976Q1-2025Q4",
+  "provider": "fed_dfast",
+  "source_id": "dfast_historic_domestic",
+  "versions": [
+    {
+      "extra": {},
+      "raw_path": "raw/fed_dfast/dfast_historic_domestic/20261206T050311Z__6d08aadcf82d.csv",
+      "retrieval": {
+        "content_type": "application/octet-stream",
+        "final_url": "https://www.federalreserve.gov/supervisionreg/files/2026_Final_Historic_Domestic.csv",
+        "http_status": 200,
+        "method": "GET",
+        "request_note": null,
+        "retrieved_at_utc": "2026-12-06T05:03:11Z",
+        "url": "https://www.federalreserve.gov/supervisionreg/files/2026_Final_Historic_Domestic.csv"
+      },
+      "sha256": "6d08aadcf82d65dcf36b856792040b82ceceef79a46ff0239afd41e0c4e7f653",
+      "size_bytes": 16936,
+      "validation": {
+        "coverage": {
+          "columns": 18,
+          "first_quarter": "1976 Q1",
+          "last_quarter": "2025 Q4",
+          "missing_cells_by_column": {
+            "BBB corporate yield": 51,
+            "Dow Jones Total Stock Market Index (Level)": 44,
+            "Market Volatility Index (Level)": 56
+          },
+          "rows": 200
+        },
+        "errors": [],
+        "passed": true,
+        "warnings": [
+          "blank cells, not imputed: {'BBB corporate yield': 51, 'Dow Jones Total Stock Market Index (Level)': 44, 'Market Volatility Index (Level)': 56}"
+        ]
+      }
+    }
+  ]
+}

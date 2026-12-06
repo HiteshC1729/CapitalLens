@@ -1,0 +1,50 @@
+{
+  "description": "Aggregate projected capital, losses and revenues by quarter (severely adverse)",
+  "provider": "fed_dfast",
+  "source_id": "dfast_nine_quarter_paths",
+  "versions": [
+    {
+      "extra": {},
+      "raw_path": "raw/fed_dfast/dfast_nine_quarter_paths/20261206T050313Z__c097b44932a2.csv",
+      "retrieval": {
+        "content_type": "application/octet-stream",
+        "final_url": "https://www.federalreserve.gov/supervisionreg/files/2026_Detailed_Nine_Quarter_Paths.csv",
+        "http_status": 200,
+        "method": "GET",
+        "request_note": null,
+        "retrieved_at_utc": "2026-12-06T05:03:13Z",
+        "url": "https://www.federalreserve.gov/supervisionreg/files/2026_Detailed_Nine_Quarter_Paths.csv"
+      },
+      "sha256": "c097b44932a2cb7e86aaa802734309ef43511e4884371391a9402f0339a155ed",
+      "size_bytes": 5619,
+      "validation": {
+        "coverage": {
+          "lines": 70,
+          "quarters": [
+            "PQ1",
+            "PQ2",
+            "PQ3",
+            "PQ4",
+            "PQ5",
+            "PQ6",
+            "PQ7",
+            "PQ8",
+            "PQ9"
+          ],
+          "required_rows_found": [
+            "Common equity tier 1 capital",
+            "Common equity tier 1 capital ratio",
+            "Loan loss rate, credit cards",
+            "Loan losses, credit cards",
+            "Risk-weighted assets"
+          ],
+          "scenario_line": "Federal Reserve estimates: severely adverse scenario",
+          "title": "Projected stressed capital ratios and components, losses, revenues, net income before taxes, and loan losses"
+        },
+        "errors": [],
+        "passed": true,
+        "warnings": []
+      }
+    }
+  ]
+}

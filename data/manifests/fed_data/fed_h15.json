@@ -1,0 +1,42 @@
+{
+  "description": "Federal Reserve Board: H.15 Selected Interest Rates",
+  "provider": "fed_data",
+  "source_id": "fed_h15",
+  "versions": [
+    {
+      "extra": {
+        "series": [
+          "RIFSPBLP_N.B"
+        ]
+      },
+      "raw_path": "raw/fed_data/fed_h15/20261206T064743Z__91a99706aef6.zip",
+      "retrieval": {
+        "content_type": "application/x-zip-compressed",
+        "final_url": "https://www.federalreserve.gov/releases/h15/data/FRB_H15_xml.zip",
+        "http_status": 200,
+        "method": "GET",
+        "request_note": null,
+        "retrieved_at_utc": "2026-12-06T06:47:43Z",
+        "url": "https://www.federalreserve.gov/releases/h15/data/FRB_H15_xml.zip"
+      },
+      "sha256": "91a99706aef62fed9d530eb0d826cef9c8fad508afce7049668ceccdcc1905c3",
+      "size_bytes": 4291867,
+      "validation": {
+        "coverage": {
+          "FRB_PRIME_RATE": {
+            "first_observation": "1955-08-04",
+            "frequency": "daily",
+            "last_observation": "2026-12-03",
+            "missing_values": 428,
+            "observations": 18611
+          }
+        },
+        "errors": [],
+        "passed": true,
+        "warnings": [
+          "FRB_PRIME_RATE: 428 blank observation(s), not imputed"
+        ]
+      }
+    }
+  ]
+}

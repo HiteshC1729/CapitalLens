@@ -1,0 +1,30 @@
+{
+  "description": "February 2026 supervisory stress test methodology",
+  "provider": "fed_dfast",
+  "source_id": "dfast_doc_methodology",
+  "versions": [
+    {
+      "extra": {},
+      "raw_path": "raw/fed_dfast/dfast_doc_methodology/20261206T050317Z__fc0330bdc98b.pdf",
+      "retrieval": {
+        "content_type": "application/pdf",
+        "final_url": "https://www.federalreserve.gov/publications/files/2026-february-supervisory-stress-test-methodology.pdf",
+        "http_status": 200,
+        "method": "GET",
+        "request_note": null,
+        "retrieved_at_utc": "2026-12-06T05:03:17Z",
+        "url": "https://www.federalreserve.gov/publications/files/2026-february-supervisory-stress-test-methodology.pdf"
+      },
+      "sha256": "fc0330bdc98b0847c73985445546135e0c5ef09d15c94b64c446cfa371416537",
+      "size_bytes": 1062787,
+      "validation": {
+        "coverage": {
+          "size_bytes": 1062787
+        },
+        "errors": [],
+        "passed": true,
+        "warnings": []
+      }
+    }
+  ]
+}

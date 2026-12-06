@@ -1,0 +1,30 @@
+{
+  "description": "2026 DFAST results (June 24, 2026)",
+  "provider": "fed_dfast",
+  "source_id": "dfast_doc_results",
+  "versions": [
+    {
+      "extra": {},
+      "raw_path": "raw/fed_dfast/dfast_doc_results/20261206T050319Z__aeecec4fa0f8.pdf",
+      "retrieval": {
+        "content_type": "application/pdf",
+        "final_url": "https://www.federalreserve.gov/publications/files/2026-dfast-results-20260624.pdf",
+        "http_status": 200,
+        "method": "GET",
+        "request_note": null,
+        "retrieved_at_utc": "2026-12-06T05:03:19Z",
+        "url": "https://www.federalreserve.gov/publications/files/2026-dfast-results-20260624.pdf"
+      },
+      "sha256": "aeecec4fa0f8872601d5d8f02f515520fdc302b61f934e24131147dfd7d6fbef",
+      "size_bytes": 2099540,
+      "validation": {
+        "coverage": {
+          "size_bytes": 2099540
+        },
+        "errors": [],
+        "passed": true,
+        "warnings": []
+      }
+    }
+  ]
+}

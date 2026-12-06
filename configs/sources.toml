@@ -1,0 +1,165 @@
+# Verified source configuration (Federal Reserve Board only). Every URL and header below was
+# checked against the live source on 2026-12-06 (see docs/DATA_SOURCES.md).
+# Only the hosts listed under [hosts] may be contacted.
+
+
+[http]
+timeout_seconds = 45
+max_retries = 4
+backoff_base_seconds = 2
+backoff_max_seconds = 60
+max_bytes = 104857600
+
+# The Fed returns HTTP 403 for Python's default User-Agent (verified), so it gets an honest,
+# identifying one. Not a browser impersonation.
+[hosts."www.federalreserve.gov"]
+min_interval_seconds = 1.0
+user_agent = "CapitalLens-research/0.1 (personal research project)"
+
+
+# Federal Reserve Board data packages (SDMX, zip). FRED and ALFRED are NOT used: their terms
+# prohibit use in connection with machine learning and storing content (docs/DATA_SOURCES.md).
+# Series names and values were verified identical to the earlier (now excluded) FRED copies.
+[[fed_packages]]
+id = "fed_chgdel"
+url = "https://www.federalreserve.gov/releases/chargeoff/data/FRB_CHGDEL_xml.zip"
+description = "Federal Reserve Board: Charge-Off and Delinquency Rates on Loans and Leases at Commercial Banks"
+data_member = "CHGDEL_data.xml"
+max_bytes = 5242880
+
+[[fed_packages.series]]
+id = "FRB_CC_CHARGEOFF_RATE"
+series_name = "STFBQCCC%STFBAILCC_MA.Q"
+title = "Charge-off rate on credit card loans, all commercial banks, seasonally adjusted"
+publisher = "Board of Governors of the Federal Reserve System (US)"
+frequency = "quarterly"
+units = "Percent, annualized, net of recoveries"
+seasonal_adjustment = "Seasonally Adjusted"
+expected_start = 1985-03-31
+min_observations = 150
+
+[[fed_packages.series]]
+id = "FRB_CC_DELINQUENCY_RATE"
+series_name = "STFBQDCC%STFBAILCC_XEOP_MA.Q"
+title = "Delinquency rate on credit card loans, all commercial banks, seasonally adjusted"
+publisher = "Board of Governors of the Federal Reserve System (US)"
+frequency = "quarterly"
+units = "Percent, end of period"
+seasonal_adjustment = "Seasonally Adjusted"
+expected_start = 1991-03-31
+min_observations = 130
+
+[[fed_packages]]
+id = "fed_h15"
+url = "https://www.federalreserve.gov/releases/h15/data/FRB_H15_xml.zip"
+description = "Federal Reserve Board: H.15 Selected Interest Rates"
+data_member = "H15_data.xml"
+max_bytes = 20971520
+max_member_bytes = 157286400
+
+[[fed_packages.series]]
+id = "FRB_PRIME_RATE"
+series_name = "RIFSPBLP_N.B"
+title = "Bank prime loan rate, business days"
+publisher = "Board of Governors of the Federal Reserve System (US)"
+frequency = "daily"
+units = "Percent per year"
+seasonal_adjustment = "Not Seasonally Adjusted"
+expected_start = 1955-08-04
+min_observations = 17000
+
+[[dfast_files]]
+id = "dfast_historic_domestic"
+url = "https://www.federalreserve.gov/supervisionreg/files/2026_Final_Historic_Domestic.csv"
+kind = "csv"
+description = "Historical domestic macro variables (Actual), 1976Q1-2025Q4"
+schema_kind = "dfast_scenario"
+scenario_name = "Actual"
+expected_header = ["Scenario Name", "Date", "Real GDP growth", "Nominal GDP growth", "Real disposable income growth", "Nominal disposable income growth", "Unemployment rate", "CPI inflation rate", "3-month Treasury rate", "5-year Treasury yield", "10-year Treasury yield", "BBB corporate yield", "Mortgage rate", "Prime rate", "Dow Jones Total Stock Market Index (Level)", "House Price Index (Level)", "Commercial Real Estate Price Index (Level)", "Market Volatility Index (Level)"]
+min_rows = 150
+
+[[dfast_files]]
+id = "dfast_baseline_domestic"
+url = "https://www.federalreserve.gov/supervisionreg/files/2026_Final_Supervisory_Baseline_Domestic.csv"
+kind = "csv"
+description = "Supervisory baseline domestic scenario, 2026Q1-2029Q1"
+schema_kind = "dfast_scenario"
+scenario_name = "Supervisory Baseline"
+expected_header = ["Scenario Name", "Date", "Real GDP growth", "Nominal GDP growth", "Real disposable income growth", "Nominal disposable income growth", "Unemployment rate", "CPI inflation rate", "3-month Treasury rate", "5-year Treasury yield", "10-year Treasury yield", "BBB corporate yield", "Mortgage rate", "Prime rate", "Dow Jones Total Stock Market Index (Level)", "House Price Index (Level)", "Commercial Real Estate Price Index (Level)", "Market Volatility Index (Level)"]
+min_rows = 13
+
+[[dfast_files]]
+id = "dfast_severely_adverse_domestic"
+url = "https://www.federalreserve.gov/supervisionreg/files/2026_Final_Supervisory_Severely_Adverse_Domestic.csv"
+kind = "csv"
+description = "Supervisory severely adverse domestic scenario, 2026Q1-2029Q1"
+schema_kind = "dfast_scenario"
+scenario_name = "Supervisory Severely Adverse"
+expected_header = ["Scenario Name", "Date", "Real GDP growth", "Nominal GDP growth", "Real disposable income growth", "Nominal disposable income growth", "Unemployment rate", "CPI inflation rate", "3-month Treasury rate", "5-year Treasury yield", "10-year Treasury yield", "BBB corporate yield", "Mortgage rate", "Prime rate", "Dow Jones Total Stock Market Index (Level)", "House Price Index (Level)", "Commercial Real Estate Price Index (Level)", "Market Volatility Index (Level)"]
+min_rows = 13
+
+[[dfast_files]]
+id = "dfast_nine_quarter_paths"
+url = "https://www.federalreserve.gov/supervisionreg/files/2026_Detailed_Nine_Quarter_Paths.csv"
+kind = "csv"
+description = "Aggregate projected capital, losses and revenues by quarter (severely adverse)"
+schema_kind = "dfast_nine_quarter"
+min_rows = 50
+
+[[dfast_files]]
+id = "dfast_public_results"
+url = "https://www.federalreserve.gov/supervisionreg/files/public_results_DFAST_2026.csv"
+kind = "csv"
+description = "Bank-level stress test results, all exercises"
+schema_kind = "dfast_results"
+expected_header = ["exercise_name", "dt_exercise_quarter", "id_rssd", "disclosure_legal_name", "scenario_id", "scenario_name", "tier1_common_actual_rat", "tier1_common_end_rat", "tier1_common_min_rat", "common_equity_tier1_actual_rat", "common_equity_tier1_end_rat", "common_equity_tier1_min_rat", "tier1_capital_actual_rat", "tier1_capital_end_rat", "tier1_capital_min_rat", "total_capital_actual_rat", "total_capital_end_rat", "total_capital_min_rat", "tier1_leverage_actual_rat", "tier1_leverage_end_rat", "tier1_leverage_min_rat", "supp_leverage_actual_rat", "supp_leverage_end_rat", "supp_leverage_min_rat", "rwa_general_appr_actual_amt", "rwa_general_appr_end_amt", "rwa_standardized_appr_actual_amt", "rwa_standardized_appr_end_amt", "loss_total_loan_amt", "loss_total_loan_rate", "loss_dom_first_mtg_amt", "loss_dom_first_mtg_rate", "loss_dom_jr_lien_heloc_amt", "loss_dom_jr_lien_heloc_rate", "loss_comml_ind_loan_amt", "loss_comml_ind_loan_rate", "loss_dom_cre_loan_amt", "loss_dom_cre_loan_rate", "loss_credit_card_loan_amt", "loss_credit_card_loan_rate", "loss_other_consumer_loan_amt", "loss_other_consumer_loan_rate", "loss_other_loan_amt", "loss_other_loan_rate", "revenue_preprovision_net_amt", "revenue_preprovision_net_rate", "income_net_interest_amt", "income_net_interest_rate", "income_noninterest_amt", "income_noninterest_rate", "expense_noninterest_amt", "expense_noninterest_rate", "revenue_other_amt", "provision_amt", "loss_securities_amt", "loss_trading_counterparty_amt", "loss_other_amt", "income_pretax_net_amt", "income_pretax_net_rate", "income_other_comprehensive_amt", "aoci_incl_capital_actual_amt", "aoci_incl_capital_end_amt"]
+min_rows = 600
+
+[[dfast_files]]
+id = "dfast_dictionary_results"
+url = "https://www.federalreserve.gov/supervisionreg/files/DFAST_data_dictionary_2026.pdf"
+kind = "pdf"
+description = "Data dictionary for public_results_DFAST_2026.csv"
+max_bytes = 10485760
+
+[[dfast_files]]
+id = "dfast_dictionary_nine_quarter"
+url = "https://www.federalreserve.gov/supervisionreg/files/DFAST-9Q-results-data-dictionary-2026.pdf"
+kind = "pdf"
+description = "Data dictionary for the nine-quarter paths file"
+max_bytes = 10485760
+
+[[dfast_files]]
+id = "dfast_doc_methodology"
+url = "https://www.federalreserve.gov/publications/files/2026-february-supervisory-stress-test-methodology.pdf"
+kind = "pdf"
+description = "February 2026 supervisory stress test methodology"
+max_bytes = 10485760
+
+[[dfast_files]]
+id = "dfast_doc_scenarios"
+url = "https://www.federalreserve.gov/publications/files/2026-final-supervisory-stress-test-scenarios-20260204.pdf"
+kind = "pdf"
+description = "Final 2026 supervisory stress test scenarios"
+max_bytes = 10485760
+
+[[dfast_files]]
+id = "dfast_doc_results"
+url = "https://www.federalreserve.gov/publications/files/2026-dfast-results-20260624.pdf"
+kind = "pdf"
+description = "2026 DFAST results (June 24, 2026)"
+max_bytes = 10485760
+
+[[dfast_files]]
+id = "dfast_doc_macro_model_guide"
+url = "https://www.federalreserve.gov/supervisionreg/files/2026-final-macroeconomic-model-guide.pdf"
+kind = "pdf"
+description = "2026 macroeconomic model guide"
+max_bytes = 10485760
+
+[[dfast_files]]
+id = "dfast_doc_domestic_data_definitions"
+url = "https://www.federalreserve.gov/supervisionreg/files/domestic-data-definitions-2025.pdf"
+kind = "pdf"
+description = "Domestic scenario variable definitions (2025 edition; 2026 edition not found)"
+max_bytes = 10485760

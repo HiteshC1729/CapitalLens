@@ -1,0 +1,138 @@
+{
+  "federal_reserve_files": [
+    {
+      "description": "Historical domestic macro variables (Actual), 1976Q1-2025Q4",
+      "id": "dfast_historic_domestic",
+      "kind": "csv",
+      "scenario_name": "Actual",
+      "url": "https://www.federalreserve.gov/supervisionreg/files/2026_Final_Historic_Domestic.csv"
+    },
+    {
+      "description": "Supervisory baseline domestic scenario, 2026Q1-2029Q1",
+      "id": "dfast_baseline_domestic",
+      "kind": "csv",
+      "scenario_name": "Supervisory Baseline",
+      "url": "https://www.federalreserve.gov/supervisionreg/files/2026_Final_Supervisory_Baseline_Domestic.csv"
+    },
+    {
+      "description": "Supervisory severely adverse domestic scenario, 2026Q1-2029Q1",
+      "id": "dfast_severely_adverse_domestic",
+      "kind": "csv",
+      "scenario_name": "Supervisory Severely Adverse",
+      "url": "https://www.federalreserve.gov/supervisionreg/files/2026_Final_Supervisory_Severely_Adverse_Domestic.csv"
+    },
+    {
+      "description": "Aggregate projected capital, losses and revenues by quarter (severely adverse)",
+      "id": "dfast_nine_quarter_paths",
+      "kind": "csv",
+      "scenario_name": null,
+      "url": "https://www.federalreserve.gov/supervisionreg/files/2026_Detailed_Nine_Quarter_Paths.csv"
+    },
+    {
+      "description": "Bank-level stress test results, all exercises",
+      "id": "dfast_public_results",
+      "kind": "csv",
+      "scenario_name": null,
+      "url": "https://www.federalreserve.gov/supervisionreg/files/public_results_DFAST_2026.csv"
+    },
+    {
+      "description": "Data dictionary for public_results_DFAST_2026.csv",
+      "id": "dfast_dictionary_results",
+      "kind": "pdf",
+      "scenario_name": null,
+      "url": "https://www.federalreserve.gov/supervisionreg/files/DFAST_data_dictionary_2026.pdf"
+    },
+    {
+      "description": "Data dictionary for the nine-quarter paths file",
+      "id": "dfast_dictionary_nine_quarter",
+      "kind": "pdf",
+      "scenario_name": null,
+      "url": "https://www.federalreserve.gov/supervisionreg/files/DFAST-9Q-results-data-dictionary-2026.pdf"
+    },
+    {
+      "description": "February 2026 supervisory stress test methodology",
+      "id": "dfast_doc_methodology",
+      "kind": "pdf",
+      "scenario_name": null,
+      "url": "https://www.federalreserve.gov/publications/files/2026-february-supervisory-stress-test-methodology.pdf"
+    },
+    {
+      "description": "Final 2026 supervisory stress test scenarios",
+      "id": "dfast_doc_scenarios",
+      "kind": "pdf",
+      "scenario_name": null,
+      "url": "https://www.federalreserve.gov/publications/files/2026-final-supervisory-stress-test-scenarios-20260204.pdf"
+    },
+    {
+      "description": "2026 DFAST results (June 24, 2026)",
+      "id": "dfast_doc_results",
+      "kind": "pdf",
+      "scenario_name": null,
+      "url": "https://www.federalreserve.gov/publications/files/2026-dfast-results-20260624.pdf"
+    },
+    {
+      "description": "2026 macroeconomic model guide",
+      "id": "dfast_doc_macro_model_guide",
+      "kind": "pdf",
+      "scenario_name": null,
+      "url": "https://www.federalreserve.gov/supervisionreg/files/2026-final-macroeconomic-model-guide.pdf"
+    },
+    {
+      "description": "Domestic scenario variable definitions (2025 edition; 2026 edition not found)",
+      "id": "dfast_doc_domestic_data_definitions",
+      "kind": "pdf",
+      "scenario_name": null,
+      "url": "https://www.federalreserve.gov/supervisionreg/files/domestic-data-definitions-2025.pdf"
+    }
+  ],
+  "federal_reserve_packages": [
+    {
+      "description": "Federal Reserve Board: Charge-Off and Delinquency Rates on Loans and Leases at Commercial Banks",
+      "id": "fed_chgdel",
+      "series": [
+        {
+          "expected_start": "1985-03-31",
+          "frequency": "quarterly",
+          "id": "FRB_CC_CHARGEOFF_RATE",
+          "min_observations": 150,
+          "publisher": "Board of Governors of the Federal Reserve System (US)",
+          "seasonal_adjustment": "Seasonally Adjusted",
+          "series_name": "STFBQCCC%STFBAILCC_MA.Q",
+          "title": "Charge-off rate on credit card loans, all commercial banks, seasonally adjusted",
+          "units": "Percent, annualized, net of recoveries"
+        },
+        {
+          "expected_start": "1991-03-31",
+          "frequency": "quarterly",
+          "id": "FRB_CC_DELINQUENCY_RATE",
+          "min_observations": 130,
+          "publisher": "Board of Governors of the Federal Reserve System (US)",
+          "seasonal_adjustment": "Seasonally Adjusted",
+          "series_name": "STFBQDCC%STFBAILCC_XEOP_MA.Q",
+          "title": "Delinquency rate on credit card loans, all commercial banks, seasonally adjusted",
+          "units": "Percent, end of period"
+        }
+      ],
+      "url": "https://www.federalreserve.gov/releases/chargeoff/data/FRB_CHGDEL_xml.zip"
+    },
+    {
+      "description": "Federal Reserve Board: H.15 Selected Interest Rates",
+      "id": "fed_h15",
+      "series": [
+        {
+          "expected_start": "1955-08-04",
+          "frequency": "daily",
+          "id": "FRB_PRIME_RATE",
+          "min_observations": 17000,
+          "publisher": "Board of Governors of the Federal Reserve System (US)",
+          "seasonal_adjustment": "Not Seasonally Adjusted",
+          "series_name": "RIFSPBLP_N.B",
+          "title": "Bank prime loan rate, business days",
+          "units": "Percent per year"
+        }
+      ],
+      "url": "https://www.federalreserve.gov/releases/h15/data/FRB_H15_xml.zip"
+    }
+  ],
+  "note": "Source-specific definitions as recorded in configs/sources.toml. Not transformed."
+}

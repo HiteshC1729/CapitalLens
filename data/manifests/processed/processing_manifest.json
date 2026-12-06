@@ -1,0 +1,103 @@
+{
+  "inputs_sha256": {
+    "dfast": {
+      "actual": "6d08aadcf82d65dcf36b856792040b82ceceef79a46ff0239afd41e0c4e7f653",
+      "baseline": "76e236695be2c8372890078acf8c01273ba5198a19afb5037045a963737c1bcc",
+      "severely_adverse": "45c2859ae7246c071b69df8623854751f0629b04393957e14fe28bc33c04ebbb"
+    },
+    "fed_packages": {
+      "fed_chgdel": "b35a570c8e7abe265c19e39cbcad67091a0add1b3b6df138b4e288586dc650a8",
+      "fed_h15": "91a99706aef62fed9d530eb0d826cef9c8fad508afce7049668ceccdcc1905c3"
+    }
+  },
+  "note": "Lineage for derived data. Contains no timestamps: identical inputs and code give an identical manifest. Raw inputs are identified by SHA-256.",
+  "outputs": {
+    "availability_assumptions": {
+      "columns": 5,
+      "duckdb_table_sha256": "5e57b96447b9cd2977c258cd835c9643309cf87427fb1369bf04405081675d9c",
+      "parquet_sha256": "dbd5d97d1b989f6ae5f2970c7479d9a33a281dd5ad53b180991c101a36718561",
+      "rows": 7
+    },
+    "dataset_summary": {
+      "columns": 4,
+      "duckdb_table_sha256": "1ae32fb9007bc43bd3ced982c4fe133521b22fb266f0f0542479ac6f032fa64c",
+      "parquet_sha256": "aaa03cfa6f701ed5ffcff7f44d871ab7af767796b7ddd0fcea9d14b60248d22c",
+      "rows": 24
+    },
+    "dfast_scenarios": {
+      "columns": 14,
+      "duckdb_table_sha256": "d8445c9215543f38057654b09bc71ad3481e7da9d0e700622a4e01a712b814c3",
+      "parquet_sha256": "cdd9465ea9b24293edaeb4dd5293379fa766c7df939874e12a7ff907843c9c27",
+      "rows": 226
+    },
+    "dfast_variables": {
+      "columns": 6,
+      "duckdb_table_sha256": "f622630364630948e274fb5769fe8db8afb26e36106b912e1473fd0ce22f2e62",
+      "parquet_sha256": "5b2518c7de09a204e5d24b613fa45b86b8ac582544b7f8f38d98b10f865ef201",
+      "rows": 16
+    },
+    "feature_catalog": {
+      "columns": 10,
+      "duckdb_table_sha256": "a71842fb29e671533dbfc57feaca527140da447809946fb426f09320ec395a6d",
+      "parquet_sha256": "31845697e2bf18ada3575fc9a8e526ddd171dbbf7a4450eafb4511395c319749",
+      "rows": 13
+    },
+    "features_estimated_availability": {
+      "columns": 24,
+      "duckdb_table_sha256": "82f5928795f873b363dbebd069f7c315f49a23c62ac5c40e017d280c1d664bfc",
+      "parquet_sha256": "51b96128f46bd7eee15bb05cf307b36b9e7597e774e49eeaafa17b3b02776857",
+      "rows": 143
+    },
+    "features_retrospective": {
+      "columns": 21,
+      "duckdb_table_sha256": "78348cd41889c730d693630214134d1e6f4cca3a3aa42bceff190793fe200e53",
+      "parquet_sha256": "3fd91893b3e3682ddb2a6d3ac3e275ef54386392eadb3a33281af4832db1a243",
+      "rows": 143
+    },
+    "fed_observations": {
+      "columns": 9,
+      "duckdb_table_sha256": "240d29f755c3a8a76abbf6f7b14441324ff1e4465a4a45effcc015ff70304224",
+      "parquet_sha256": "5c6ed57bac4f8fe6707e37421f4803ecbc8bbcf6cc916624a816c67acc246541",
+      "rows": 18921
+    },
+    "fed_quarterly": {
+      "columns": 13,
+      "duckdb_table_sha256": "c9239bd20a4d4f3b649963bf2a70997eb4efa2b7e74ca9614aa4a4c14c292a7f",
+      "parquet_sha256": "35cade4fa1e23c3a42ad8470f4d8dec002f44c9ea43b7398117d2b4a84c66cb9",
+      "rows": 596
+    },
+    "quarterly_economic_panel": {
+      "columns": 8,
+      "duckdb_table_sha256": "531b765a5e82def4d1f945d03f8a126b975be11e67d70f727819052a9f611c10",
+      "parquet_sha256": "926e863b428e33fc49a77d8023bf90b7ab9fcc76946cd5204ebabe01cde4442f",
+      "rows": 167
+    },
+    "raw_file_lineage": {
+      "columns": 10,
+      "duckdb_table_sha256": "69f6f0f9ece5b9d00d092a94776f96a9abe0766d0323c2644b663c1b842867e0",
+      "parquet_sha256": "609a5d9bba307eac6badaf90cd601a29a2163f1597bd5b94e59f7e94ad729c74",
+      "rows": 14
+    },
+    "scenario_features": {
+      "columns": 12,
+      "duckdb_table_sha256": "0d52d26971c1e68ed97721fe5d4737cadff20dd4fd67ade9224e1980e6ab5052",
+      "parquet_sha256": "bcde5839157f1ac79e59b19feffa58eace5066e8fd08035b0d4f29f37ddd2a9e",
+      "rows": 26
+    },
+    "source_consistency": {
+      "columns": 10,
+      "duckdb_table_sha256": "16add138155985e9c11b6390ce15bc34627043c459efb9bc93549989c847db81",
+      "parquet_sha256": "95fcfe39e3962e2fe5dfb67f27b10d1d65d78a673113015fa9762e0b66194b74",
+      "rows": 1
+    }
+  },
+  "parameters": {
+    "daily_to_quarterly": "mean of monthly means of business-day values (blanks excluded)",
+    "estimated_origin_offset_days": 60,
+    "macro_source": "Federal Reserve stress-test historical file (actual), as published",
+    "panel_first_quarter": "1985Q1",
+    "point_in_time": "not built (no permitted vintage source)",
+    "retrospective_first_origin": "1991Q1",
+    "scenario_first_origin": "2025Q4"
+  }
+}

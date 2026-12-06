@@ -1,0 +1,30 @@
+{
+  "description": "Final 2026 supervisory stress test scenarios",
+  "provider": "fed_dfast",
+  "source_id": "dfast_doc_scenarios",
+  "versions": [
+    {
+      "extra": {},
+      "raw_path": "raw/fed_dfast/dfast_doc_scenarios/20261206T050318Z__2b25a6244909.pdf",
+      "retrieval": {
+        "content_type": "application/pdf",
+        "final_url": "https://www.federalreserve.gov/publications/files/2026-final-supervisory-stress-test-scenarios-20260204.pdf",
+        "http_status": 200,
+        "method": "GET",
+        "request_note": null,
+        "retrieved_at_utc": "2026-12-06T05:03:18Z",
+        "url": "https://www.federalreserve.gov/publications/files/2026-final-supervisory-stress-test-scenarios-20260204.pdf"
+      },
+      "sha256": "2b25a6244909d22dfb73824d153f24763e1fd851d3adaeffb46039d6463b39c8",
+      "size_bytes": 1862605,
+      "validation": {
+        "coverage": {
+          "size_bytes": 1862605
+        },
+        "errors": [],
+        "passed": true,
+        "warnings": []
+      }
+    }
+  ]
+}

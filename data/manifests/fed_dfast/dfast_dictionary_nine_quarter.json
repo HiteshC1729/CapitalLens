@@ -1,0 +1,30 @@
+{
+  "description": "Data dictionary for the nine-quarter paths file",
+  "provider": "fed_dfast",
+  "source_id": "dfast_dictionary_nine_quarter",
+  "versions": [
+    {
+      "extra": {},
+      "raw_path": "raw/fed_dfast/dfast_dictionary_nine_quarter/20261206T050316Z__f359b7a972a1.pdf",
+      "retrieval": {
+        "content_type": "application/pdf",
+        "final_url": "https://www.federalreserve.gov/supervisionreg/files/DFAST-9Q-results-data-dictionary-2026.pdf",
+        "http_status": 200,
+        "method": "GET",
+        "request_note": null,
+        "retrieved_at_utc": "2026-12-06T05:03:16Z",
+        "url": "https://www.federalreserve.gov/supervisionreg/files/DFAST-9Q-results-data-dictionary-2026.pdf"
+      },
+      "sha256": "f359b7a972a1b174500408d349f881b20391428b9a8e0e82e273528cf4732e30",
+      "size_bytes": 156821,
+      "validation": {
+        "coverage": {
+          "size_bytes": 156821
+        },
+        "errors": [],
+        "passed": true,
+        "warnings": []
+      }
+    }
+  ]
+}

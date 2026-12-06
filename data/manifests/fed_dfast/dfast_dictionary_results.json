@@ -1,0 +1,30 @@
+{
+  "description": "Data dictionary for public_results_DFAST_2026.csv",
+  "provider": "fed_dfast",
+  "source_id": "dfast_dictionary_results",
+  "versions": [
+    {
+      "extra": {},
+      "raw_path": "raw/fed_dfast/dfast_dictionary_results/20261206T050315Z__36e435920fe8.pdf",
+      "retrieval": {
+        "content_type": "application/pdf",
+        "final_url": "https://www.federalreserve.gov/supervisionreg/files/DFAST_data_dictionary_2026.pdf",
+        "http_status": 200,
+        "method": "GET",
+        "request_note": null,
+        "retrieved_at_utc": "2026-12-06T05:03:15Z",
+        "url": "https://www.federalreserve.gov/supervisionreg/files/DFAST_data_dictionary_2026.pdf"
+      },
+      "sha256": "36e435920fe8ede685e453bcc05af034402bbdf6c3a8914b4319092f25ed9fed",
+      "size_bytes": 173746,
+      "validation": {
+        "coverage": {
+          "size_bytes": 173746
+        },
+        "errors": [],
+        "passed": true,
+        "warnings": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "description": "Supervisory severely adverse domestic scenario, 2026Q1-2029Q1",
+  "provider": "fed_dfast",
+  "source_id": "dfast_severely_adverse_domestic",
+  "versions": [
+    {
+      "extra": {},
+      "raw_path": "raw/fed_dfast/dfast_severely_adverse_domestic/20261206T050312Z__45c2859ae724.csv",
+      "retrieval": {
+        "content_type": "application/octet-stream",
+        "final_url": "https://www.federalreserve.gov/supervisionreg/files/2026_Final_Supervisory_Severely_Adverse_Domestic.csv",
+        "http_status": 200,
+        "method": "GET",
+        "request_note": null,
+        "retrieved_at_utc": "2026-12-06T05:03:12Z",
+        "url": "https://www.federalreserve.gov/supervisionreg/files/2026_Final_Supervisory_Severely_Adverse_Domestic.csv"
+      },
+      "sha256": "45c2859ae7246c071b69df8623854751f0629b04393957e14fe28bc33c04ebbb",
+      "size_bytes": 1824,
+      "validation": {
+        "coverage": {
+          "columns": 18,
+          "first_quarter": "2026 Q1",
+          "last_quarter": "2029 Q1",
+          "missing_cells_by_column": {},
+          "rows": 13
+        },
+        "errors": [],
+        "passed": true,
+        "warnings": []
+      }
+    }
+  ]
+}
